@@ -170,6 +170,10 @@ set hlsearch
 " enable mouse
 set mouse=a
 
+" git-gutter
+" wait git finish avoiding residual status
+let g:gitgutter_async = 0
+
 " Install taglist
 " 1) w3m https://www.vim.org/scripts/download_script.php?src_id=19574 #may changed
 " 2) decompress in ~/.vim/
